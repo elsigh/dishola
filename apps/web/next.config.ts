@@ -8,9 +8,6 @@ const nextConfig: NextConfig = {
   },
   distDir: process.env.NODE_ENV === "development" ? ".next-dev" : ".next",
   transpilePackages: ["@dishola/types", "@dishola/supabase"],
-  eslint: {
-    ignoreDuringBuilds: true
-  },
   images: {
     remotePatterns: [
       {
